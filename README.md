@@ -1,5 +1,5 @@
 <h1 align="center">Mostafa Mohamed Abd Elzaher</h1>
-<h3 align="center">Data Engineer | Cloud Infrastructure (AWS & Azure) | Computers & Control Engineering Senior</h3>
+<h3 align="center">Data Engineer | Cloud Infrastructure (AWS & Azure) | Computers & Control Engineering Student</h3>
 
 <p align="center">
   <strong>Seeking Data Engineering Internship (Starting Jan 2027)</strong>
